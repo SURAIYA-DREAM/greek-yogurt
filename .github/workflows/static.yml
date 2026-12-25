@@ -35,8 +35,8 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Prepare site
         run: > 
-           mkdir -p _site
-           cp suraiya.html _site/index.html
+           mkdir -p _site &&
+           cp suraiya.html _site/index.html &&
            cp -r baby.css images _site/ 2>/dev/null || true
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
